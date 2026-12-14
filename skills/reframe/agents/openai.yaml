@@ -1,0 +1,5 @@
+interface:
+  display_name: "Reframe"
+  short_description: "Learn the expert words for what you build, then rewrite it"
+policy:
+  allow_implicit_invocation: false
