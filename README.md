@@ -23,7 +23,7 @@ cd /path/to/skills
 bunx skills@latest add .
 ```
 
-Re-run after each change. To test a single skill, pass its path, e.g. `bunx skills@latest add ./in-progress/to-tickets`.
+Re-run after each change. To test a single skill, pass its path, e.g. `bunx skills@latest add ./skills/to-tickets`.
 
 ## LICENSE
 
